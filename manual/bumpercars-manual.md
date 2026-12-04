@@ -2,6 +2,7 @@
 
 **Game Program instructions**
 For the Atari 2600 Video Computer System. One or two players. 2K cartridge, 16 games.
+<!-- cover: ../images/bumpercars-screenshot.png -->
 
 ---
 
