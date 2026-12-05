@@ -204,3 +204,11 @@ Stella's standard keys, unless you have changed them:
 | Left difficulty A / B | F5 / F6 |
 | Left joystick | Arrow keys, Space for the button |
 | Right joystick | Y (up), H (down), G (left), J (right), F for the button |
+
+---
+
+## About
+
+Build 1. By Robert Gremillion.
+
+Free to play, share and hack, not to sell. Licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). For cartridges or other commercial use, contact Robert Gremillion.

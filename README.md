@@ -30,3 +30,7 @@ Build 1.
 The source code is not part of this repository.
 
 Bumper Cars is an independent homebrew game. It is not made, licensed or endorsed by Atari.
+
+## License
+
+Free to play, share and hack, not to sell: [CC BY-NC-SA 4.0](LICENSE.md). For cartridges or any other commercial use, contact Robert Gremillion first.
